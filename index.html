@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Flow - Programmer & Content Creator">
+  <title>Flow | Programmer & Content Creator</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="photo/logo.png" type="image/x-icon">
+</head>
+<body data-theme="light" data-lang="en">
+  
+  <!-- Loading Screen -->
+  <div class="loader-wrapper">
+    <span class="loader"></span>
+  </div>
+
+  <header>
+    <a href="#" class="logo">
+      <img src="photo/Untitled_2.jpeg" alt="Flow Logo">
+      Flow
+    </a>
+    
+    <label for="menu-toggle" class="menu-icon">
+      <i class="fas fa-bars"></i>
+    </label>
+    <nav class="navigation">
+      <a href="#Home" data-i18n="home">Home</a>
+      <a href="#services" data-i18n="services">Services</a>
+      <a href="#official-account" data-i18n="official_account">Official Account</a>
+      <a href="#projects" data-i18n="projects">Projects</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" title="Toggle Light/Dark Mode">
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+    <button class="theme-toggle" title="Toggle Light/Dark Mode">
+        <i class="fas fa-sun"></i>
+  </header>
+
+  <section class="main" id="Home">
+    <div class="main-content">
+      <h3 data-i18n="hello">Hello, I am <br><span style="color: var(--highlight);">Flow</span></h3>
+      <h4 data-i18n="title">Programmer | Content Creator</h4>
+      <a href="#projects" class="main-btn" data-i18n="view_work">View my work</a>
+      <div class="social-icons">
+        <a href="https://www.youtube.com/@FlowDevYT" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.tiktok.com/@flow_dev?_t=ZS-8yIxmW8Eztn&_r=1" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="main-image-container">
+      <img class="main-image" src="photo/Screenshot_2024-12-28-61508.png" alt="Flow Profile Image">
+      <div class="main-image-bg"></div>
+    </div>
+  </section>
+
+  <section class="cards" id="services">
+    <h2 class="services-header" data-i18n="services">Services</h2>
+    <div class="content">
+      <div class="card">
+        <div class="icon">
+          <i class="fas fa-code"></i>
+        </div>
+        <div class="info">
+          <h3 data-i18n="web_dev">Web Development</h3>
+          <p data-i18n="web_desc">I create modern, responsive websites with clean code and great user experience for any device.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon">
+          <i class="fas fa-gamepad"></i>
+        </div>
+        <div class="info">
+          <h3 data-i18n="game_dev">Game Development</h3>
+          <p data-i18n="game_desc">Design and development of fun, interactive games for various platforms with engaging gameplay.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon">
+          <i class="fas fa-video"></i>
+        </div>
+        <div class="info">
+          <h3 data-i18n="content_creation">Content Creation</h3>
+          <p data-i18n="content_desc">Educational and entertaining content about programming, technology and creative projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="official-account" id="official-account">
+    <h2 class="title" data-i18n="official_accounts">Official Accounts</h2>
+    <div class="content">
+      <div class="official-account-card">
+        <a href="https://www.youtube.com/@FlowDevYT" target="_blank" rel="noopener noreferrer">
+          <img src="photo/Untitled_2.jpeg" alt="Flow Channel Profile">
+        </a>
+        <h3>Flow | فلو</h3>
+        <p data-i18n="channel1_desc">Subscribe for the latest content about programming and technology!</p>
+        <a href="https://www.youtube.com/@FlowDevYT" class="main-btn" target="_blank" rel="noopener noreferrer" data-i18n="visit_channel">Visit Channel</a>
+      </div>
+      <div class="official-account-card">
+        <a href="https://www.youtube.com/@Flow_dev-2" target="_blank" rel="noopener noreferrer">
+          <img src="photo/Untitled_12.jpeg" alt="Flow 2 Channel">
+        </a>
+        <h3>Flow 2</h3>
+        <p data-i18n="channel2_desc">Tutorials and coding tips for beginners and advanced developers.</p>
+        <a href="https://www.youtube.com/@Flow_dev-2" class="main-btn" target="_blank" rel="noopener noreferrer" data-i18n="visit_channel">Visit Channel</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2 class="title" data-i18n="my_projects">My Projects & Games</h2>
+    <div class="content">
+      <div class="project-card">
+        <img src="photo/game_1.png" alt="Zombie Survival Game">
+        <div class="project-info">
+          <h3>Zombie Survival</h3>
+          <p data-i18n="zombie_desc">A comble survival game made by Yassine Flow. Fight zombies and survive as long as you can!</p>
+          <a href="https://flow44.itch.io/zombie-game1" class="main-btn" target="_blank" rel="noopener noreferrer" data-i18n="play_now">Play Now</a>
+        </div>
+      </div>
+      
+      <div class="project-card">
+        <img src="photo/game_2.png" alt="Geometry Dash Game">
+        <div class="project-info">
+          <h3>Geometry Dash</h3>
+          <p data-i18n="geometry_desc">A challenging geometry-based platformer game by Yassine Flow. Test your reflexes!</p>
+          <a href="https://flow44.itch.io/geometry-dash" class="main-btn" target="_blank" rel="noopener noreferrer" data-i18n="play_now">Play Now</a>
+        </div>
+      </div>
+      
+      <div class="project-card">
+        <img src="photo/game_3.png" alt="Knowledge Challenge Game">
+        <div class="project-info">
+          <h3>Knowledge Challenge</h3>
+          <p data-i18n="knowledge_desc">A fun and educational quiz game by Yassine Flow. Test your knowledge!</p>
+          <a href="https://flow44.itch.io/knowledge-challenge" class="main-btn" target="_blank" rel="noopener noreferrer" data-i18n="play_now">Play Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> <span data-i18n="footer_text">This website made by Flow. All rights reserved.</span></p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <div class="back-to-top" title="Back to Top">
+    <i class="fas fa-arrow-up"></i>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
